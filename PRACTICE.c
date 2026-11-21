@@ -1,12 +1,23 @@
 #include<stdio.h>
-const char* getaddress(){
-    const char p[]="I ask you , are you my master?";
-    
-    return p;
-}
-
-int main(void){
-    printf("%p\n",(void*)getaddress());
-
-    return 0;
+int main(){
+    int c;
+    char s[10000];
+    char s2[10000];
+    int i = 0;
+    while((c=getchar()) != '\n'){
+        s[i]=c;i++;
+    }
+    int k = 0;
+    while((c=getchar()) != '\n'&&c!=EOF){
+        s2[k]=c;k++;
+    }
+    int same;
+    for(int j = 0; j < i;j++){
+        for(int l = 0,same = 0;l < k;l++){
+            if(s[j] == s2[l]){same = 1;break;}
+        }
+        if(!same){
+            putchar(s[i]);
+        }
+    }
 }

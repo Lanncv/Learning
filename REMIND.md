@@ -1,6 +1,6 @@
 
 1. whenever the function"getchar"is called,he getchar a char!  
-2. void no return!  
+2. void no return value. 
 3. “=" and "==“！！  
 4. There is no doubt in "int c",because of the permission to allowing EOF exisited.
 5. int 32bit,
@@ -24,3 +24,17 @@
 15. **Dangling Pointer**  The stack will be distoryed in return sentence,if you return a pointer which point a stack,it will return UB,but the compiler often optimizes it to (NULL).
 16. .C file will be compiled by c++ compiler.
 17. No, c='1'||'2',because the priority of '=' is higher than '||'.
+18. When it come to comparing of the float or double , it is better to use the Absolute difference to replace if(x!= a).
+19. Not a\<b\<c
+20. 浮点错误（SIGFPE）,The zero could'd use as b in a/b;
+21. long long --> %lld
+22. 毛线团装箱：由于碎片化物理限制，总长度除以单价无效。需按周期（每6组+7根）打表找规律。
+
+    树形结构：用一维数组 parent[v] = u 存图。算深度就用 while 循环顺藤摸瓜往上爬。
+23. 1.0 / i * (i * 2 - 1),FUCK,The priority of'/'and '*' are equal.
+24. 逻辑耦合”和“状态割裂”，一个变量身兼数职.核心考量：可读性（Readability）、防御性（Defensive）、解耦（Decoupling）
+25. getchar() get "char",when it get '1',rather 1; 
+26. 硬编码的毒药
+27. 浮点数输出时，%f 默认只保留 6 位小数。
+28. "while (-1)" is true, the "while“ only reconginze "0" or not "0".
+29. '\0' ==int 0;

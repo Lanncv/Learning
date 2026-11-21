@@ -25,5 +25,10 @@ github students pack ,JetBrains Students Pack
 - 10.2
 - 10.4 Programing anti
 - 10.9 Pointer.
-- 10.12 PTA's questions.
-  
+- 10.12 PTA's questions.Drawing my Learning Map.
+### (K&R,PTA,GDB,KNKING--->CSAPP,discrete math(1.5year)-->datastruct-->OS/IP/TCP/Compile Principle)
+- 10.13 Caculator,K&R exercises.Kerchhoffs 准则，隐写，改最低有效位来隐写; .venv
+  10.23 FUCK, practicing C question PTA;Linear algebra;
+- 10.29 Docker,dsh in Linux.Read some book, *Natural Philosophy*.
+- 11 .3 *Code: The Hidden Language of Computer Hardware and Software*,Pta,Caculus.
+- 11 .6 Logic Gate, PTA , C , Discrete Math.
