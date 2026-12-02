@@ -38,3 +38,8 @@
 27. 浮点数输出时，%f 默认只保留 6 位小数。
 28. "while (-1)" is true, the "while“ only reconginze "0" or not "0".
 29. '\0' ==int 0;
+30. error: variable-sized object may not be initialized except with an empty initializer
+        23 |     int MatrixR[r1][c2] = {0};
+31. 长度相同保持输入顺序——这叫稳定排序。
+32. sizeof(s) 是指针大小。数组在形参里已经退化成指针了，所以长度信息丢失，必须另外传 n——这就是为什么 void f(int a[], int n) 总要带个 n。
+33. char x[][] 是非法的,而且char *s,与char s[][10]不等价，体现在s+1的内存跨越上

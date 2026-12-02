@@ -1,0 +1,1 @@
+#define swap(t,x,y) do{t temp = y ; y = x ; x = temp;}

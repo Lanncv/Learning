@@ -1,5 +1,5 @@
 #include<stdio.h>
-char* strrindex(char s[],char t[]){
+char* strrindex(char s[],char t[]){//Write with low readbility;
     int i=0;
     int j=0;
     char *p=s;
@@ -24,6 +24,7 @@ char* strrindex(char s[],char t[]){
     return (p==s)? 0 : p;
 
 }
+
 int main(){
     char s[]="Hello,ZZH,hhhh";
     char t[]="ZZH";
@@ -31,11 +32,12 @@ int main(){
     printf("%s",strrindex(s,t));
     return 0;
 }
+
 int strrindex(char s[], char t[]){
     int i,j,k,pos;
 
     pos=-1;
-    for(i=0 ;s[i]!= '\0'; i++){
+    for(i=0 ;s[i]!= '\0'; i++){    // Out 'i' used in traverse s[], inside 'j' &‘k’used to compare;
         for(j=i,k=0;t[k]!='\0'&&s[j]==t[k];j++,k++)
             ;
         if(k>0&&t[k]=='\0')

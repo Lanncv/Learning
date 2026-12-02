@@ -1,6 +1,7 @@
 #include<stdio.h>
 #include<stdlib.h>
 #include<ctype.h>
+#include<math.h>//with math.h u need to add -lm at the end in CLT;
 
 #define MAXVAL 100
 #define MAXOP 100
@@ -13,7 +14,7 @@ double pop(void);
 int getch(void);
 void ungetch(int c);
 
-char buf[BUFFSIZE];
+char buf[BUFFSIZE];// The type of char will cause problems with operation of"EOF"; It's better to switch it to int;
 int bufp=0;
 int sp = 0;
 double val[MAXVAL];
@@ -65,6 +66,17 @@ int main(void){
                     n=op1 / op2;/*舍弃小数位*/
                     push (op1-(n+1)*op2);
                 }
+                break;
+            case 's':
+                push(sin(pop()));
+                break;
+            case 'e':
+                push(exp(pop()));
+                break;
+            case 'p':
+                op2=pop();
+                op1=pop();
+                push(pow(op1,op2));
                 break;
             default:
                 printf("error: Unknown command %s\n", s);

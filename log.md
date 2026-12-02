@@ -32,3 +32,5 @@ github students pack ,JetBrains Students Pack
 - 10.29 Docker,dsh in Linux.Read some book, *Natural Philosophy*.
 - 11 .3 *Code: The Hidden Language of Computer Hardware and Software*,Pta,Caculus.
 - 11 .6 Logic Gate, PTA , C , Discrete Math.
+- 11 .30; Linear Algebra; Caculus; I have came to " A = LDU";It's a good idea to try my own martrix multiplications Program;
+- Piano I practice the MYGO;!! The next i will get 八十八鍵の宇宙.

@@ -1,23 +1,18 @@
 #include<stdio.h>
 int main(){
-    int c;
-    char s[10000];
-    char s2[10000];
-    int i = 0;
-    while((c=getchar()) != '\n'){
-        s[i]=c;i++;
+    struct VOCA{
+        char s[10];
+        int count;
+    } voca[20] = {0};
+    int vocanum,j;
+    for( vocanum = 0; vocanum <= 20; vocanum++){
+        
+        scanf("%s",(voca+vocanum)->s);
+        if(*(voca+vocanum)->s == '#')break;
+        
+        for(j = 0;*(((voca+vocanum)->s)+j) != '\0';j++)
+            ;(voca+vocanum)->count = j;
     }
-    int k = 0;
-    while((c=getchar()) != '\n'&&c!=EOF){
-        s2[k]=c;k++;
-    }
-    int same;
-    for(int j = 0; j < i;j++){
-        for(int l = 0,same = 0;l < k;l++){
-            if(s[j] == s2[l]){same = 1;break;}
-        }
-        if(!same){
-            putchar(s[i]);
-        }
-    }
+    printf("######## %d #######",vocanum);
+    
 }
